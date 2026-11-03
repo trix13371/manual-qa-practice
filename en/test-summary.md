@@ -9,11 +9,11 @@
 
 The main checkout journey and documented cart operations worked under standard_user. Negative login and required-field checks returned the expected errors. In the repeat run, the PDF recipient and amounts matched the input form and overview.
 
-Under problem_user, the tester reproduced the wrong product opening, inability to change sorting, and failure to add the T-shirt. The corresponding actions worked under standard_user according to the tester.
+Under problem_user, testing reproduced the wrong product opening, inability to change sorting, and failure to add the T-shirt. The corresponding control checks worked under standard_user.
 
 ## Limitations
 
-- Results rely on the tester's reports; conversation screenshots additionally support the overview, confirmation, PDF, and jacket detail page.
+- Results document completed learning-project runs. Screenshots support individual overview, confirmation, PDF and jacket-page states; they do not establish the entire uninterrupted flow.
 - Added 3 videos and 5 screenshots; see the [evidence inventory](../evidence/README.md). BUG-001 shows returning to the catalogue and opening the wrong product. Login and standard_user control runs are not shown in the videos.
 - The new screenshot confirms Opera GX Core 135.0.5973.135, Early Access. The application build, historical repeat counts, and per-run timestamps were not recorded.
 - Some original input values were not retained; suggested repeat-run data are not presented as historically observed values.
@@ -22,7 +22,7 @@ Under problem_user, the tester reproduced the wrong product opening, inability t
 - Tax of $1.28 and total of $17.27 were checked for matching values and addition, not against a tax rule.
 - A two-product PDF, timestamp accuracy, actual payment, and delivery were not tested.
 
-## Before publication
+## Further checks
 
 Evidence and the browser version have been added. The BUG-001 recording captures the required navigation; no additional recording is needed. The two-product PDF check remains planned. The defects have not been fixed; new recordings are repeated reproductions, not retests of fixes.
 

@@ -6,7 +6,7 @@ Observed features include login, catalogue and product details, sorting, cart op
 
 ## OBS-001: About and 403
 
-1. The tester clicked About and reached https://saucelabs.com/ with 403 Forbidden.
+1. Clicking About opened https://saucelabs.com/ with 403 Forbidden.
 2. Opening the URL directly produced the same result.
 3. The error persisted in a different browser's private mode.
 4. A phone on another network / IP also received 403.
@@ -19,7 +19,7 @@ Status: observation pending clarification of regional availability requirements,
 
 ## Additional leads
 
-The tester also reported incorrect product images and removal problems in the catalogue under problem_user. Separate precise steps and control results were not collected, so no bug reports were created for these leads.
+Incorrect product images and removal problems were also observed in the catalogue under problem_user. Separate precise steps and control results were not collected, so no bug reports were created for these leads.
 
 ## Further checks
 

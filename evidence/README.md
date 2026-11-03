@@ -1,8 +1,8 @@
 # Доказательства / Evidence
 
-Добавлены 3 видео и 5 скриншотов, предоставленных тестировщиком 14 сентября 2026 года. Файлы скопированы без изменения содержимого; SHA-256 копий сравнен с оригиналами. Повторяющийся скриншот версии браузера сохранён в одном экземпляре. Видео содержат исходные звуковые дорожки.
+Набор доказательств от 14 сентября 2026 года: 3 видео и 5 скриншотов. Файлы скопированы без изменения содержимого; SHA-256 копий сравнен с оригиналами. Повторяющийся скриншот версии браузера сохранён в одном экземпляре. Видео содержат исходные звуковые дорожки.
 
-Three videos and five screenshots were provided by the tester on 14 September 2026. Copies are byte-identical to the originals, verified with SHA-256. The duplicate browser-version screenshot is stored once. Videos retain their original audio tracks.
+The evidence set dated 14 September 2026 includes three videos and five screenshots. Copies are byte-identical to the originals, verified with SHA-256. The duplicate browser-version screenshot is stored once. Videos retain their original audio tracks.
 
 [Галерея на русском](../ru/evidence-review.md) · [English gallery](../en/evidence-review.md)
 
@@ -32,6 +32,6 @@ Three videos and five screenshots were provided by the tester on 14 September 20
 
 ## Границы доказательств / Evidence limits
 
-Логин пользователя и контрольные прогоны под standard_user не показаны в видеозаписях. Эти условия взяты из сообщений тестировщика. Для BUG-001 переход с названия рюкзака на куртку виден в записи; повторная запись не требуется. Для PDF сохранён скриншот, не сам PDF-файл. Дата в PDF не использовалась как проверенный источник времени выполнения.
+Логин пользователя и контрольные прогоны под standard_user не показаны в видеозаписях. Эти условия указаны в тест-кейсах, но не подтверждаются видеозаписями. Для BUG-001 переход с названия рюкзака на куртку виден в записи; повторная запись не требуется. Для PDF сохранён скриншот, не сам PDF-файл. Дата в PDF не использовалась как проверенный источник времени выполнения.
 
-Login and standard_user control runs are not shown in the videos; these conditions come from the tester's messages. BUG-001 captures selecting the backpack name and opening the jacket; no replacement recording is needed. The PDF evidence is a screenshot, not a PDF file. The date printed in the PDF was not treated as a verified execution timestamp.
+Login and standard_user control runs are not shown in the videos; these conditions are documented in the test cases, but not established by the recordings. BUG-001 captures selecting the backpack name and opening the jacket; no replacement recording is needed. The PDF evidence is a screenshot, not a PDF file. The date printed in the PDF was not treated as a verified execution timestamp.

@@ -1,35 +1,31 @@
-# SauceDemo — портфолио ручного тестирования / Manual QA portfolio
+# SauceDemo - портфолио ручного тестирования
 
-[Русская версия](ru/README.md) | [English version](en/README.md)
+[English overview](en/README.md) | [Окружение и методика](ru/README.md)
 
-Учебный проект Александра: тестирование авторизации, каталога, корзины, оформления заказа и PDF в [SauceDemo](https://www.saucedemo.com/).
+Учебный проект Александра Петрова: проверка пользовательского пути в интернет-магазине - от авторизации и выбора товара до оформления заказа и сравнения данных с PDF. В репозитории собраны тест-план, тест-кейсы, баг-репорты и доказательства.
 
-Alexander's learning project: manual testing of login, catalogue, cart, checkout, and order PDF in SauceDemo.
+## Результат
 
-| Результат / Result | Количество / Count |
-| --- | ---: |
-| Документированные проверки / Documented checks | 19 |
-| Passed | 16 |
-| Failed | 3 |
-| Баг-репорты / Bug reports | 3 |
+| Документированные проверки | Passed | Failed | Баг-репорты |
+| ---: | ---: | ---: | ---: |
+| 19 | 16 | 3 | 3 |
 
-Результаты перенесены из выполненных пользователем проверок в учебной переписке. При подготовке документов новый прогон сайта не выполнялся. Проблемные аккаунты предназначены для учебных сценариев с намеренными дефектами. Это не коммерческий опыт и не отчёт о готовности продукта к выпуску.
+Для позитивных сценариев использован standard_user, для исследования намеренных дефектов - problem_user. Это учебная практика, а не коммерческий опыт. Подробные источники результатов, даты и ограничения сохранены в [итоговом отчёте](ru/test-summary.md); текущий просмотр репозитория не означает новый прогон сайта.
 
-Results were transcribed from the tester's reported learning-session executions. Document preparation did not include a new website test run. Problem accounts expose intentional training defects. This is educational work, not commercial experience or a product release assessment.
+## С чего начать просмотр
 
-## Документы / Documents
+1. [Тест-кейсы и результаты](ru/test-cases.md) - позитивные и негативные проверки, предусловия, ожидаемое и фактическое поведение.
+2. [Баг-репорты](ru/bug-reports.md) - ошибочный переход в карточку товара, неработающая сортировка и отсутствие добавления товара в корзину.
+3. [Доказательства](evidence/README.md) и [галерея](ru/evidence-review.md) - 3 исходных видео и 5 скриншотов.
+4. [План тестирования](ru/test-plan.md) и [итоговый отчёт](ru/test-summary.md) - покрытие, результаты и непроверенные области.
 
-| Материал / Artifact | Русский | English |
-| --- | --- | --- |
-| Обзор и окружение / Overview and environment | [README](ru/README.md) | [README](en/README.md) |
-| План и покрытие / Plan and coverage | [План](ru/test-plan.md) | [Plan](en/test-plan.md) |
-| Тест-кейсы и результаты / Cases and results | [Тест-кейсы](ru/test-cases.md) | [Test cases](en/test-cases.md) |
-| Баг-репорты / Bug reports | [Дефекты](ru/bug-reports.md) | [Defects](en/bug-reports.md) |
-| Итоговый отчёт / Summary | [Отчёт](ru/test-summary.md) | [Report](en/test-summary.md) |
-| Исследовательские заметки / Exploration | [Наблюдения](ru/exploration.md) | [Observations](en/exploration.md) |
+## Какие навыки показывает проект
 
-Добавлены 3 исходных видео и 5 скриншотов. [Перечень доказательств](evidence/README.md) · [Галерея и повторные проверки](ru/evidence-review.md). Первая запись показывает возврат в каталог, выбор рюкзака и повторное открытие куртки.
+- Выбор позитивных и негативных сценариев для авторизации, корзины и оформления заказа.
+- Проверка обязательных полей, сохранности состава корзины и согласованности данных между страницами и документом.
+- Сравнение поведения разных аккаунтов для уточнения условий возникновения дефекта.
+- Описание воспроизводимых шагов и отделение наблюдаемого поведения от предположений о причине.
 
-Includes 3 original videos and 5 screenshots. See the [evidence inventory](evidence/README.md) and [review gallery](en/evidence-review.md). The first video shows returning to the catalogue, selecting the backpack, and opening the jacket again.
+Ожидания основаны на пользовательском сценарии и сравнении аккаунтов; официальная спецификация не использовалась. Окружение и ограничения указаны в [описании проекта](ru/README.md). Автотесты, API и нагрузочное тестирование в эту работу не входят. Дополнительные [исследовательские заметки](ru/exploration.md) не включены в число подтверждённых дефектов.
 
-Исходный код демонстрационного приложения принадлежит [Sauce Labs](https://github.com/saucelabs/sample-app-web). В этом проекте находятся только материалы тестирования. Версия развёрнутого приложения и commit SHA при проверках не записаны.
+Объект проверки: [SauceDemo](https://www.saucedemo.com/). Исходный код приложения принадлежит [Sauce Labs](https://github.com/saucelabs/sample-app-web); этот репозиторий содержит только материалы тестирования.

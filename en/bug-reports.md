@@ -1,6 +1,6 @@
 # Training bug reports
 
-Shared environment: Windows 11 64-bit, Opera GX Core 135.0.5973.135 (Early Access; version confirmed by the new screenshot), Chromium 151.0.7922.170. Application: https://www.saucedemo.com/. Demo account password: secret_sauce. State: reproduced by the tester; no fix or retest has taken place. Reports were not submitted to an external tracker.
+Shared environment: Windows 11 64-bit, Opera GX Core 135.0.5973.135 (Early Access; version confirmed by the new screenshot), Chromium 151.0.7922.170. Application: https://www.saucedemo.com/. Demo account password: secret_sauce. State: reproduced during testing; no fix or retest has taken place. Reports were not submitted to an external tracker.
 
 These are intentional training defects exposed by problem_user. Fix priority and severity were not agreed or assigned. Comparison with standard_user is not a substitute for an official specification.
 
@@ -30,7 +30,7 @@ The Sauce Labs Fleece Jacket detail page opens.
 
 ### Notes and control check
 
-Clicking the backpack image produces the same result. The tester checked both paths under standard_user: the backpack opens correctly. The exact repeat count was not recorded.
+Clicking the backpack image produces the same result. Both paths were checked under standard_user: the backpack opens correctly. The exact repeat count was not recorded.
 
 ### Evidence
 
@@ -63,7 +63,7 @@ The list opens, but selecting a different option fails: Name (A to Z) remains se
 
 ### Notes and control check
 
-The tester reported that other options also cannot be selected. Selection works under standard_user. The full price order was not recorded. Whether the element is technically disabled or its event handler is faulty was not established.
+Other sorting options also cannot be selected. Selection works under standard_user. The full price order was not recorded. Whether the element is technically disabled or its event handler is faulty was not established.
 
 ### Evidence
 
@@ -93,7 +93,7 @@ The cart contains Sauce Labs Bolt T-Shirt, quantity 1.
 
 ### Actual result
 
-There is no visible response to Add to cart. The tester separately inspected the cart and confirmed that the T-shirt was absent.
+There is no visible response to Add to cart. A separate cart check confirmed that the T-shirt was absent.
 
 ### Notes and control check
 

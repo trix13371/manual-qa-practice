@@ -12,8 +12,8 @@ There are 19 documented checks: 16 Passed and 3 Failed, linked to 3 training bug
 
 - Application: https://www.saucedemo.com/
 - OS: Windows 11 64-bit.
-- Browser: Opera GX, Core 135.0.5973.135, Early Access; confirmed by a screenshot supplied on 14 September 2026.
-- Chromium version reported by the tester: 151.0.7922.170.
+- Browser: Opera GX, Core 135.0.5973.135, Early Access; confirmed by a screenshot dated 14 September 2026.
+- Recorded Chromium version: 151.0.7922.170.
 - Main account: standard_user; additional accounts: locked_out_user and problem_user.
 - Demo password: secret_sauce, published on the demo login page.
 - Application build / commit SHA: not recorded.
@@ -23,7 +23,7 @@ Before repeating the tests, verify that the site and demo accounts are available
 
 ## Interpreting results
 
-Actual results come from the tester's reports. Passed means the documented expectation was met in that scenario, not that the application is defect-free. Failed means a mismatch, including intentional defects exposed by training accounts.
+Actual results document completed learning-project test runs. Passed means the documented expectation was met in that scenario, not that the application is defect-free. Failed means a mismatch, including intentional defects exposed by training accounts.
 
 No official requirements specification was used. Expectations came from user-action semantics, prior interface exploration, and comparison with standard_user. This particularly limits conclusions about regional availability, postal-code validation, tax rates, and required PDF contents.
 

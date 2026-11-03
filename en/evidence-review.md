@@ -1,4 +1,4 @@
-# Evidence gallery — 14 September 2026
+# Evidence gallery - 14 September 2026
 
 [Test cases](test-cases.md) · [Bug reports](bug-reports.md) · [All attachments](../evidence/README.md)
 
@@ -16,7 +16,7 @@ Opera GX Core 135.0.5973.135, Early Access; Chromium 151.0.7922.170; Windows 11 
 | [BUG-002](bug-reports.md#bug-002) | [Sorting selection](../evidence/bug-002-sorting.mp4) | Selection attempts with Name (A to Z) remaining displayed |
 | [BUG-003](bug-reports.md#bug-003) | [Adding the T-shirt](../evidence/bug-003-add-to-cart.mp4) | An add attempt followed by an empty cart |
 
-The username is not displayed in the videos. The problem_user precondition and standard_user control results come from the tester's reports.
+The username is not displayed in the videos. The problem_user precondition and standard_user controls are documented in the test cases, but the videos do not show login or account switching.
 
 ## Checkout and PDF repeat checks
 
@@ -53,4 +53,4 @@ Thank you for your order!, Back Home, and Generate PDF order are displayed. This
 
 The additional data comparison meets expectations. A separate quantity field and PDF timestamp correctness were not checked. The two-product order check remains unexecuted.
 
-Screenshots capture separate states, not a continuous form-to-PDF flow. Their data agree; the exact action sequence comes from the tester's reports.
+Screenshots capture separate states, not a continuous form-to-PDF flow. Their data agree; the action sequence is documented in the test cases but is not fully established by these screenshots.
