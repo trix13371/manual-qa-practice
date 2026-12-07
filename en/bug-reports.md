@@ -2,7 +2,19 @@
 
 Shared environment: Windows 11 64-bit, Opera GX Core 135.0.5973.135 (Early Access; version confirmed by the new screenshot), Chromium 151.0.7922.170. Application: https://www.saucedemo.com/. Demo account password: secret_sauce. State: reproduced during testing; no fix or retest has taken place. Reports were not submitted to an external tracker.
 
-These are intentional training defects exposed by problem_user. Fix priority and severity were not agreed or assigned. Comparison with standard_user is not a substitute for an official specification.
+These are intentional training defects exposed by problem_user. Fix priority and severity were not agreed or assigned during the original run. Comparison with standard_user is not a substitute for an official specification.
+
+## Impact assessment
+
+Added on 7 December 2026 using existing reports and evidence, without a new test run. This is a proposed training assessment for a hypothetical shop whose main goal is correct product selection and purchase; the SauceDemo owner has not approved it.
+
+| Defect | Proposed severity | Proposed priority | Reasoning |
+| --- | --- | --- | --- |
+| BUG-001 | Major | P2 | A different product's information opens, disrupting selection. Complete inability to purchase was not established. |
+| BUG-002 | Minor | P3 | Catalogue ordering is unavailable; browsing and product selection remain possible. |
+| BUG-003 | Major | P1 | The selected item cannot reach the cart through this path, blocking that purchase. A shop-wide outage was not established. |
+
+Here Major means a substantial function or purchase path is disrupted; Minor means an auxiliary function is limited. P1/P2/P3 propose an investigation order within these three training reports. Real priorities need frequency, affected-user and workaround data.
 
 <a id="bug-001"></a>
 
