@@ -12,9 +12,9 @@ Login comes first because it gates the remaining features. Cart and checkout cov
 
 | Area | Cases | Results |
 | --- | --- | --- |
-| Login | AUTH-01–AUTH-07 | 7 Passed |
-| Cart, standard account | CART-01–CART-03 | 3 Passed |
-| Required fields and checkout | CHECKOUT-01–CHECKOUT-05 | 5 Passed |
+| Login | AUTH-01-AUTH-07 | 7 Passed |
+| Cart, standard account | CART-01-CART-03 | 3 Passed |
+| Required fields and checkout | CHECKOUT-01-CHECKOUT-05 | 5 Passed |
 | PDF | PDF-01 | 1 Passed |
 | Product details, sorting, and cart under problem_user | CATALOG-01, SORT-01, CART-04 | 3 Failed |
 

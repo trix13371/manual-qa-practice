@@ -12,9 +12,9 @@
 
 | Область | Кейсы | Результаты |
 | --- | --- | --- |
-| Авторизация | AUTH-01–AUTH-07 | 7 Passed |
-| Корзина, основной аккаунт | CART-01–CART-03 | 3 Passed |
-| Обязательные поля и оформление | CHECKOUT-01–CHECKOUT-05 | 5 Passed |
+| Авторизация | AUTH-01-AUTH-07 | 7 Passed |
+| Корзина, основной аккаунт | CART-01-CART-03 | 3 Passed |
+| Обязательные поля и оформление | CHECKOUT-01-CHECKOUT-05 | 5 Passed |
 | PDF | PDF-01 | 1 Passed |
 | Карточка товара, сортировка, добавление под problem_user | CATALOG-01, SORT-01, CART-04 | 3 Failed |
 
